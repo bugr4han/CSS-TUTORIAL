@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS Units Tutorial" />
+    <meta name="description" content="CSS Units Explained" />
+    <title>CSS UNITS TUTORIAL</title>
+    <style>
+      /* 
+        =====================================================================
+        🌟 CSS UNITS TUTORIAL
+        Bu dosyada tüm önemli ölçü birimleri (px, %, em, rem, vh, vw) 
+        TEK SAYFADA örneklerle anlatılır.
+        =====================================================================
+        */
+
+      /* ---------------------------------------------------------------
+           ROOT FONT-SIZE
+           rem → her zaman root (html) font-size'a göre hesaplanır.
+        --------------------------------------------------------------- */
+      html {
+        font-size: 16px; /* 1rem = 16px */
+      }
+
+      /* ---------------------------------------------------------------
+           GENEL BODY AYARLARI
+        --------------------------------------------------------------- */
+      body {
+        margin: 0;
+        padding: 2rem;
+        font-family: sans-serif;
+        background-color: #f3f3f3;
+      }
+
+      /* ---------------------------------------------------------------
+           ANA KAPSAYICI (PERCENTAGE, REM, BOX MODEL)
+        --------------------------------------------------------------- */
+      .container {
+        width: 90%; /* Viewport genişliğinin %90’ı */
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+        background-color: #e0e0e0;
+        box-sizing: border-box;
+        min-height: 60vh; /* Ekran yüksekliğinin %60’ı */
+      }
+
+      /* ---------------------------------------------------------------
+           EM - REM - PERCENT - VW - VH KARŞILAŞTIRMA KUTUSU
+        --------------------------------------------------------------- */
+      .unit-demo {
+        padding: 1.5rem;
+        background: #cce5ff;
+        margin-bottom: 2rem;
+        font-size: 1.2rem;
+        border-radius: 8px;
+      }
+
+      .text-em {
+        font-size: 2em;
+        /* 2 × parent font-size → 1.2rem * 2 = 2.4rem = 38.4px */
+        color: #003366;
+      }
+
+      .text-rem {
+        font-size: 1.5rem;
+        /* Her zaman root’a göre → 16px * 1.5 = 24px */
+        color: #006633;
+      }
+
+      .text-percent {
+        font-size: 150%;
+        /* parent font-size’ın %150’i → 1.2rem * 1.5 = 1.8rem */
+        color: #cc3300;
+      }
+
+      /* ---------------------------------------------------------------
+           VW & VH ÖRNEĞİ - EKRAN BOYUTUNA GÖRE DEĞİŞEN KUTU
+        --------------------------------------------------------------- */
+      .box {
+        font-size: 1.5em; /* Parent’a göre */
+        width: 100%; /* Container genişliğinin %100’ü */
+        height: 20vh; /* Ekran yüksekliğinin %20’si */
+        background-color: #90caf9;
+        margin-bottom: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .small-box {
+        font-size: 1rem;
+        width: 60vw; /* Ekran genişliğinin %60’ı */
+        height: 5em; /* Parent font-size × 5 */
+        background-color: #ffab91;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* ---------------------------------------------------------------
+           ARKA PLAN VE YAZI ÖRNEĞİ
+        --------------------------------------------------------------- */
+      .background {
+        background: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapercave.com%2Fwp%2Fwp7051637.jpg&f=1&nofb=1&ipt=7e6293279f08ac93f189a06346c622688baf4d7bd5473281a1d191f571d2839f")
+          center / cover no-repeat;
+
+        height: 100vh; /* Viewport yüksekliği */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 5rem;
+        text-align: center;
+        color: #fff;
+      }
+
+      .background h1 {
+        font-size: 3rem; /* Root’a göre */
+        margin-bottom: 1rem;
+      }
+      .background p {
+        font-size: 2rem;
+        letter-spacing: 2px;
+      }
+
+      /* ---------------------------------------------------------------
+           RESPONSIVE ÖRNEKLER
+        --------------------------------------------------------------- */
+      @media (max-width: 768px) {
+        .box {
+          height: 25vh;
+          font-size: 1.3em;
+        }
+        .small-box {
+          width: 70vw;
+          height: 6em;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .box {
+          height: 30vh;
+          font-size: 1.1em;
+        }
+        .small-box {
+          width: 60vw;
+          height: 7em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="unit-demo">
+        <h2>📏 EM, REM ve % Karşılaştırması</h2>
+        <p class="text-em">Bu yazı 2em → parent’a göre büyür</p>
+        <p class="text-rem">Bu yazı 1.5rem → root’a göre büyür</p>
+        <p class="text-percent">Bu yazı %150 → parent’ın %150'si</p>
+      </div>
+
+      <div class="box">
+        Bu kutu: 1.5em yazı boyutu, %100 genişlik, 20vh yükseklik
+      </div>
+
+      <div class="small-box">
+        Bu kutu: 1rem yazı boyutu, 60vw genişlik, 5em yükseklik
+      </div>
+    </div>
+
+    <div class="background">
+      <h1>Welcome To The Site</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+  </body>
+</html>

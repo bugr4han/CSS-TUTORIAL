@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>POSITION & Z-INDEX ÖRNEKLERİ</title>
+    <style>
+      /* 1. Z-index örneği */
+      .sample1 span {
+        width: 60px;
+        height: 60px;
+        display: inline-block;
+        background: red;
+        position: relative;
+        left: 50px;
+        z-index: -1;
+      }
+
+      /* 2. Relative parent - Absolute child */
+      .outer-box {
+        width: 200px;
+        height: 200px;
+        background: #a7a7a7;
+        position: relative;
+        margin-top: 20px;
+      }
+      .inner-box {
+        width: 60px;
+        height: 60px;
+        background: blue;
+        position: absolute;
+        right: 10px;
+        top: 10px;
+      }
+
+      /* 3. Z-index katmanlama */
+      .red-box,
+      .blue-box {
+        width: 120px;
+        height: 120px;
+        position: relative;
+      }
+      .red-box {
+        background: red;
+        top: 20px;
+        left: 20px;
+        z-index: 2;
+      }
+      .blue-box {
+        background: blue;
+        top: -40px;
+        left: 10px;
+        z-index: 1;
+      }
+
+      /* 4. Fixed bar */
+      .fixed-topbar {
+        width: 50%;
+        padding: 10px;
+        background: black;
+        color: white;
+        text-align: center;
+        position: fixed;
+        bottom: 20px;
+        left: 25%;
+      }
+
+      /* 5. Absolute arka plan */
+      .img-example img {
+        position: absolute;
+        z-index: -1;
+        width: 350px;
+        height: 220px;
+      }
+      .img-example h2 {
+        padding-left: 170px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>1. Z-index</h2>
+    <div class="sample1">
+      <span></span>
+      Lorem ipsum dolor sit amet.
+    </div>
+
+    <h2>2. Relative + Absolute</h2>
+    <div class="outer-box">
+      <div class="inner-box"></div>
+    </div>
+
+    <h2>3. Katmanlama</h2>
+    <div class="red-box"></div>
+    <div class="blue-box"></div>
+
+    <h2>4. Fixed Bar</h2>
+    <div class="fixed-topbar">Sabit Bar</div>
+
+    <h2>5. Arka Planda Absolute</h2>
+    <div class="img-example">
+      <h2>THY</h2>
+      <img src="/RESOURCES/thy2.png" alt="" />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <style>
+      * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+      }
+      .box {
+        text-align: center;
+        background-color: #f2f2f2;
+        width: 200px;
+        height: 150px;
+        border: 1px solid black;
+        margin: 10px;
+      }
+      .container {
+        width: 75%;
+        margin: 0 auto;
+        min-height: 600px;
+        background-color: black;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        /* justify-content: flex-start; */ /* Öğeleri sol başa hizalar (LTR dillerde). Klasik ve yaygın kullanımdır. */
+        /* justify-content: flex-end; */ /* Öğeleri sağa hizalar (LTR dillerde). */
+        /* justify-content: end; */ /* İçerik yönüne göre sona hizalar. 'start' gibi logical property'dir. */
+        /* justify-content: center; */ /* Öğeleri yatayda merkeze hizalar. */
+        /* justify-content: space-between; */ /* İlk ve son öğe kenarlara, diğerleri aralarında eşit boşlukla yer alır. */
+        /* justify-content: space-around; */ /* Öğelerin etrafında eşit boşluk olur. Kenarlarda yarım boşluk kalır. */
+        /* justify-content: space-evenly; */ /* Tüm öğeler ve kenarlar arasında tamamen eşit boşluk olur. */
+        /* justify-content: left; */ /* Öğeleri kesin olarak sola hizalar. Tarayıcı desteği sınırlı olabilir. */
+        /* justify-content: right; */ /* Öğeleri kesin olarak sağa hizalar. Desteği her yerde yoktur. */
+        align-items: flex-start; /* Öğeleri çapraz eksenin başına hizalar. 
+                /* align-items: stretch; Varsayılan değerdir. Öğeler, konteynerin tüm çapraz eksenini kaplayacak şekilde esner. */
+        /* align-items: flex-end; Öğeleri çapraz eksenin sonuna hizalar. 
+                /* align-items: center; Öğeleri çapraz eksende ortalar. */
+        /* align-items: baseline; Öğeleri metin taban çizgisine (baseline) göre hizalar. */
+        flex-wrap: wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <h1>Article 1</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="box">
+        <h1>Article 2</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="box">
+        <h1>Article 3</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="box">
+        <h1>Article 4</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="box">
+        <h1>Article 5</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="box">
+        <h1>Article 6</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+    </div>
+  </body>
+</html>

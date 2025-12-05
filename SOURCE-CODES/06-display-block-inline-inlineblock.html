@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <style>
+      /* ====================== DISPLAY ÖZETİ ======================
+           INLINE:
+             - Yan yana dizilir
+             - width / height almaz
+             - Sadece içerik kadar alan kaplar
+
+           BLOCK:
+             - Her zaman alt satıra geçer
+             - width / height alır
+             - Satırın tamamını kaplar
+
+           INLINE-BLOCK:
+             - Yan yana dizilir (inline gibi)
+             - width / height alır (block gibi)
+        ============================================================ */
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+
+      h2 {
+        color: #333;
+        margin-top: 30px;
+      }
+
+      .ornek {
+        background: #f5f5f5;
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 5px;
+      }
+
+      .inline span {
+        background: #ff9999;
+        padding: 10px;
+        margin: 5px;
+      }
+
+      .block div {
+        background: #99ff99;
+        padding: 15px;
+        margin: 10px 0;
+      }
+
+      .inline-block div {
+        background: #9999ff;
+        padding: 15px;
+        margin: 5px;
+        display: inline-block;
+        width: 100px;
+        height: 60px;
+      }
+
+      .ozet {
+        background: #fff3cd;
+        padding: 15px;
+        border-left: 4px solid #ffc107;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Display Özellikleri</h1>
+
+    <h2>1. INLINE</h2>
+    <p>Yan yana dizilir. Boyut verilmez.</p>
+    <div class="ornek inline">
+      <span>Inline 1</span>
+      <span>Inline 2</span>
+      <span>Inline 3</span>
+    </div>
+
+    <h2>2. BLOCK</h2>
+    <p>Alt alta dizilir. Boyut verilebilir.</p>
+    <div class="ornek block">
+      <div>Block 1</div>
+      <div>Block 2</div>
+    </div>
+
+    <h2>3. INLINE-BLOCK</h2>
+    <p>Yan yana dizilir. Boyut verilebilir.</p>
+    <div class="ornek inline-block">
+      <div>Kutu 1</div>
+      <div>Kutu 2</div>
+      <div>Kutu 3</div>
+    </div>
+
+    <div class="ozet">
+      <h3>Özet:</h3>
+      <p><strong>Inline:</strong> Yan yana + Boyut yok</p>
+      <p><strong>Block:</strong> Alt alta + Boyut var</p>
+      <p><strong>Inline-Block:</strong> Yan yana + Boyut var</p>
+    </div>
+  </body>
+</html>

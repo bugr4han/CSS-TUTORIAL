@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Animations Tutorial Linkleri</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center; 
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #111827, #1f2937, #0f172a);
+        color: #f1f5f9;
+      }
+
+      .container {
+        width: 600px;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 35px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 0 35px rgba(0, 0, 0, 0.4);
+        text-align: center;
+        animation: fadeIn 0.8s ease;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      h1 {
+        font-size: 28px;
+        margin-bottom: 20px;
+      }
+
+      .demo {
+        width: 120px;
+        height: 120px;
+        background: linear-gradient(135deg, #3b82f6, #6366f1);
+        margin: 20px auto;
+        border-radius: 16px;
+        animation: float 3s ease-in-out infinite;
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-12px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .btn {
+        display: block;
+        width: 100%;
+        padding: 16px;
+        margin: 12px 0;
+        border-radius: 10px;
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        font-size: 15px;
+        background: linear-gradient(135deg, #2563eb, #4f46e5);
+        box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+        transition: 0.25s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>CSS Animations Tutorial Linkleri</h1>
+
+      <div class="demo"></div>
+
+      <a
+        class="btn"
+        href="https://www.w3schools.com/css/css3_animations.asp"
+        target="_blank"
+      >
+        W3Schools - CSS Animations
+      </a>
+
+      <a
+        class="btn"
+        href="https://developer.mozilla.org/en-US/docs/Web/CSS/animation"
+        target="_blank"
+      >
+        MDN - Animation Kılavuzu
+      </a>
+
+      <a
+        class="btn"
+        href="https://css-tricks.com/almanac/properties/a/animation/"
+        target="_blank"
+      >
+        CSS Tricks - Animation Özelliği
+      </a>
+
+      <a
+        class="btn"
+        href="https://www.freecodecamp.org/news/how-to-create-custom-css-animations/"
+        target="_blank"
+      >
+        freeCodeCamp - CSS Animasyon Dersleri
+      </a>
+    </div>
+  </body>
+</html>

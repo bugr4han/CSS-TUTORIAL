@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <style>
+      /* Tüm elemanların varsayılan margin ve padding değerleri sıfırlanıyor, kutu modeli düzenleniyor */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      /* Sayfa arka plan rengi kırmızı (varsayılan - masaüstü) */
+      body {
+        background-color: red;
+      }
+
+      /* Tablet cihazlar için (768px ve altı) arka plan mavidir */
+      @media (max-width: 768px) {
+        body {
+          background-color: blue;
+        }
+      }
+
+      /* Telefonlar için (500px ve altı) arka plan yeşil olur */
+      @media (max-width: 500px) {
+        body {
+          background-color: green;
+        }
+      }
+
+      /* Paragraf varsayılan olarak gizlidir */
+      p {
+        display: none;
+      }
+
+      /* Ekran genişliği 768px ve üzerindeyse paragraf gösterilir */
+      @media (min-width: 768px) {
+        p {
+          display: block;
+        }
+      }
+
+      /* İçeriği saran kapsayıcı alan */
+      .container {
+        max-width: 1100px; /* Maksimum genişlik 1100px */
+        margin: 0 auto; /* Ortalanır */
+        display: flex; /* Flexbox sistemi kullanılır */
+        flex-wrap: wrap; /* Alt satıra geçmesine izin verilir */
+      }
+
+      /* Her bir kutunun genel özellikleri */
+      .box {
+        border: 3px solid black; /* Kalın siyah çerçeve */
+        background-color: aliceblue; /* Açık mavi tonunda arka plan */
+        width: 25%; /* Genişlik: %25 (4 kutu yan yana sığar) */
+        padding: 10px; /* İç boşluk */
+        text-align: center;
+      }
+
+      /* Tablet ekranlarda kutular %50 genişlikte (2 sütun) */
+      @media (max-width: 768px) {
+        .box {
+          width: 50%;
+        }
+      }
+
+      /* Telefon ekranlarında kutular %100 genişlikte (1 sütun) */
+      @media (max-width: 500px) {
+        .box {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Error,
+      aspernatur.
+    </p>
+    <div class="container">
+      <div class="box">
+        <h1>Article 1</h1>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+      </div>
+      <div class="box">
+        <h1>Article 1</h1>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+      </div>
+      <div class="box">
+        <h1>Article 1</h1>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+      </div>
+      <div class="box">
+        <h1>Article 1</h1>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS EKLEME YÖNTEMLERİ</title>
+    
+    <!-- 1) HARİCİ (EXTERNAL) CSS → Ayrı dosyadan çağırma -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- 2) DAHİLİ (INTERNAL) CSS → <style> etiketinin içine yazma -->
+    <style>
+      h2 {
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 3) SATIR İÇİ (INLINE) CSS → Etiketin içine style="" yazma -->
+    <h1 style="color: red">Bu Inline CSS</h1>
+
+    <h2>Bu Internal CSS</h2>
+
+    <h3>Bu External CSS</h3>
+  </body>
+</html>

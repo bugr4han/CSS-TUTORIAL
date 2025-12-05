@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <style>
+      .kutu {
+        width: 300px;
+        height: 150px;
+        background-color: lightgreen;
+
+        /* === MARGIN === */
+
+        /* Tek tek yön belirtme */
+        margin-top: 10px; /* Üst boşluk */
+        margin-right: 20px; /* Sağ boşluk */
+        margin-bottom: 30px; /* Alt boşluk */
+        margin-left: 40px; /* Sol boşluk */
+
+        /* Kısa yol (shorthand) - yukarıdakilerin yerine geçer */
+        margin: 10px 20px 30px 40px;
+        /* Sıralama: Top Right Bottom Left */
+
+        /* Diğer shorthand örnekleri:
+                margin: 20px;               → Her yöne 20px
+                margin: 20px 40px;          → Üst/Alt: 20px, Sağ/Sol: 40px
+                margin: 20px 40px 60px;     → Üst: 20px, Sağ/Sol: 40px, Alt: 60px
+                margin: 0 auto;             → Yatayda ortalama (blok elementler için)
+                */
+
+        /* === PADDING === */
+
+        /* Tek tek yön belirtme */
+        padding-top: 5px; /* İçerik ile üst kenar arası */
+        padding-right: 10px;
+        padding-bottom: 15px;
+        padding-left: 20px;
+
+        /* Kısa yol (shorthand) - yukarıdakilerin yerine geçer */
+        padding: 5px 10px 15px 20px;
+        /* Sıralama: Top Right Bottom Left */
+
+        /* Diğer shorthand örnekleri:
+                padding: 10px;              → Her yöne 10px
+                padding: 10px 20px;         → Üst/Alt: 10px, Sağ/Sol: 20px
+                padding: 10px 20px 30px;    → Üst: 10px, Sağ/Sol: 20px, Alt: 30px
+                */
+      }
+    </style>
+  </head>
+  <body>
+    <h4>CSS TUTORIAL</h4>
+    <div class="kutu1"></div>
+    <p>Contact Us</p>
+    <p style="margin-top: 50px; margin-left: 50px">CSS LESSONS</p>
+    <br /><br />
+    <div class="kutu2">
+      <h3 class="paddingDuzenlemeleri">CSS LESSONS</h3>
+      <p>WELCOME!</p>
+      <p style="padding-top: 50px; padding-left: 160px">CODERS</p>
+    </div>
+  </body>
+</html>

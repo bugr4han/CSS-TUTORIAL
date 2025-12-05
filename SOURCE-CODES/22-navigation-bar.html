@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      ul {
+        width: 100%;
+        background-color: gray;
+        margin: 0; /* margin reset */
+        padding: 0; /* padding reset */
+        text-align: center; /* <li>’leri ortalamak için */
+      }
+
+      ul li {
+        display: inline-block;
+        width: 140px;
+        list-style-type: none;
+        padding: 8px 0;
+        margin: 0 5px; /* sağ/sol boşluk */
+        text-align: center; /* <a>’yı ortalamak için */
+      }
+
+      ul li a {
+        display: block;
+        text-decoration: none;
+        color: lightgrey;
+        font-weight: bold;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+
+      ul li a:hover {
+        color: red;
+        transition: 0.5s;
+      }
+
+      i {
+        padding-left: 5px;
+        padding-right: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>
+        <a href=""><i class="fa-solid fa-house"></i>Home</a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-newspaper"></i>News</a>
+      </li>
+      <li>
+        <a href=""><i class="fa-solid fa-address-book"></i>Contact</a>
+      </li>
+      <li>
+        <a href=""><i class="fa-regular fa-address-card"></i>About</a>
+      </li>
+    </ul>
+  </body>
+</html>

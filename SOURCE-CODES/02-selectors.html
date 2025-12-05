@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tüm CSS Seçiciler – Açıklamalı Örnek</title>
+    <style>
+      /* ----------------------------------------------------
+           1) UNIVERSAL SELECTOR – Tüm elementleri seçer
+        -----------------------------------------------------*/
+      * {
+        box-sizing: border-box; /* Tüm öğelerin kutu modeli düzeni */
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+      }
+
+      /* ----------------------------------------------------
+           2) TAG SELECTOR – Belirli etiketleri seçer (h1)
+        -----------------------------------------------------*/
+      h1 {
+        color: red;
+      }
+
+      /* ----------------------------------------------------
+           3) GROUP SELECTOR – h1 ve p'ye aynı stil uygulanır
+        -----------------------------------------------------*/
+      h1,
+      p {
+        background-color: lightblue;
+        margin-bottom: 10px;
+      }
+
+      /* ----------------------------------------------------
+           4) ID SELECTOR – Sadece ID'si "logo" olan eleman
+        -----------------------------------------------------*/
+      #logo {
+        font-weight: bold;
+        color: darkblue;
+      }
+
+      /* ----------------------------------------------------
+           5) CLASS SELECTOR – .info sınıfına sahip tüm elemanlar
+        -----------------------------------------------------*/
+      .info {
+        border: 1px solid gray;
+      }
+
+      /* ----------------------------------------------------
+           6) ID + CLASS – Hem id hem class eşleşince
+        -----------------------------------------------------*/
+      #para1.lead {
+        font-style: italic;
+      }
+
+      /* ----------------------------------------------------
+           7) DESCENDANT SELECTOR – .info içindeki tüm span'lar
+        -----------------------------------------------------*/
+      .info span {
+        color: red;
+      }
+
+      /* ----------------------------------------------------
+           8) CLASS içinde CLASS – .info içindeki .primary
+        -----------------------------------------------------*/
+      .info .primary {
+        font-weight: bold;
+      }
+
+      /* ----------------------------------------------------
+           9) ATTRIBUTE SELECTOR – Belirli attribute'a sahip öğeler
+        -----------------------------------------------------*/
+      a[target="_blank"] {
+        color: red;
+        text-decoration: underline;
+      }
+
+      /* ----------------------------------------------------
+           10) DESCENDANT – div içindeki tüm p'leri seçer
+        -----------------------------------------------------*/
+      div p {
+        color: green;
+      }
+
+      /* ----------------------------------------------------
+           11) CHILD SELECTOR – Sadece div'in doğrudan p çocukları
+        -----------------------------------------------------*/
+      div > p {
+        color: darkgreen;
+      }
+
+      /* ----------------------------------------------------
+           12) ADJACENT SIBLING – div'den hemen sonraki p
+        -----------------------------------------------------*/
+      div + p {
+        color: orange;
+      }
+
+      /* ----------------------------------------------------
+           13) FIRST-CHILD – İlk çocuk p
+        -----------------------------------------------------*/
+      div > p:first-child {
+        text-decoration: underline;
+      }
+
+      /* ----------------------------------------------------
+           14) NTH-CHILD – div içindeki 3. p
+        -----------------------------------------------------*/
+      div > p:nth-child(3) {
+        font-size: 20px;
+      }
+
+      /* ----------------------------------------------------
+           15) UL içinde son li
+        -----------------------------------------------------*/
+      .div2 > ul li:last-child {
+        color: red;
+      }
+
+      /* ----------------------------------------------------
+           16) DERİN SEÇİM – iç içe li seçim örneği
+        -----------------------------------------------------*/
+      .div2 > ul > div > li:first-child {
+        color: blue;
+      }
+
+      /* ----------------------------------------------------
+           17) Tüm linkleri seç – <a>
+        -----------------------------------------------------*/
+      a {
+        text-decoration: none;
+      }
+
+      /* ----------------------------------------------------
+           18) UL → LI → A zinciri
+        -----------------------------------------------------*/
+      ul li a {
+        color: purple;
+      }
+
+      /* ----------------------------------------------------
+           19) COMPOUND SELECTOR – Hem card hem highlight classı olan
+        -----------------------------------------------------*/
+      div.card.highlight {
+        border: 2px solid green;
+        padding: 10px;
+      }
+
+      /* ----------------------------------------------------
+           20) IMPORTANT – Bu class her durumda mavi olur
+        -----------------------------------------------------*/
+      .override {
+        color: blue !important;
+      }
+
+      /* ----------------------------------------------------
+           21) CHILD COMBINATOR (container)
+        -----------------------------------------------------*/
+      .container > p {
+        color: blue;
+        font-weight: bold;
+      }
+
+      /* ----------------------------------------------------
+           22) NTH-CHILD örneği (ul listesi)
+        -----------------------------------------------------*/
+      ul li:nth-child(2) {
+        background-color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Seçiciler – Tüm Örnekler Bir Arada</h1>
+
+    <!-- ------------------------------------------------------
+         GROUP + TAG SELECTOR açıklaması
+    ------------------------------------------------------- -->
+    <p>Bu paragraf grouping selector tarafından biçimlendirildi.</p>
+
+    <!-- ------------------------------------------------------
+         CHILD SELECTOR
+    ------------------------------------------------------- -->
+    <div class="container">
+      <p>Bu paragraf child combinator ile seçildi.</p>
+
+      <div>
+        <p>Bu paragraf seçilmez çünkü doğrudan çocuk değil.</p>
+      </div>
+    </div>
+
+    <!-- ------------------------------------------------------
+         COMPOUND SELECTOR
+    ------------------------------------------------------- -->
+    <div class="card highlight">
+      Bu div hem "card" hem "highlight" sınıfına sahip.
+    </div>
+
+    <!-- ------------------------------------------------------
+         ATTRIBUTE SELECTOR ÖRNEĞİ
+    ------------------------------------------------------- -->
+    <a href="https://example.com" target="_blank">Yeni sekmede açılan link</a
+    ><br />
+    <a href="https://example.com" target="_self">Aynı sekmede açılan link</a>
+
+    <h2>nth-child Örneği</h2>
+    <ul>
+      <li>Birinci</li>
+      <li>İkinci (nth-child ile seçildi)</li>
+      <li>Üçüncü</li>
+    </ul>
+
+    <!-- ------------------------------------------------------
+         ÇOKLU SEÇİMLERİN TAM DEMOSU
+    ------------------------------------------------------- -->
+    <div>
+      <p>div içindeki paragraf 1</p>
+      <p>div içindeki paragraf 2</p>
+      <p>div içindeki paragraf 3</p>
+      <p>div içindeki paragraf 4</p>
+    </div>
+
+    <p>div'den hemen sonra gelen p</p>
+
+    <div>
+      <h1>Başlık H1</h1>
+      <h2>Alt Başlık H2</h2>
+      <p>div içinde bir paragraf</p>
+    </div>
+
+    <div class="div2">
+      <p>Lorem ipsum</p>
+      <ul>
+        <li>Öğe 1</li>
+        <li>Öğe 2</li>
+        <li>Öğe 3</li>
+        <div>
+          <li>Öğe 4 (div içi)</li>
+        </div>
+      </ul>
+    </div>
+
+    <header>
+      <h1>Header 1</h1>
+      <h1 id="logo">Logo Başlığı</h1>
+
+      <ul>
+        <li><a href="#">İletişim</a></li>
+        <li><a href="#">Hizmetler</a></li>
+      </ul>
+    </header>
+
+    <h1>Header 2</h1>
+
+    <p id="para1" class="lead info">
+      Bu bir <strong>ID + class</strong> kombinasyonu.
+    </p>
+
+    <p class="info">
+      Bu paragrafta <span class="primary">renkli</span> bir kelime var.
+    </p>
+
+    <p class="info">Bu paragrafta <span>normal</span> bir span var.</p>
+
+    <p>Normal bir paragraf</p>
+
+    <a href="#">Ana Sayfa</a>
+
+    <p class="info override" style="color: red">
+      Bu paragrafta <code>!important</code> örneği var.
+    </p>
+  </body>
+</html>

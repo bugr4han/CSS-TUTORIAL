@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="CSS LESSONS" />
+    <meta name="description" content="We Are Learning CSS" />
+    <title>LEARN CSS</title>
+    <style>
+      .kutu1 {
+        /* Sabit genişlik – piksel cinsinden */
+        width: 100px;
+        height: 100px;
+        background-color: aquamarine;
+      }
+
+      .kutu2 {
+        /* Yüzdelik genişlik – ekranın %50'si */
+        width: 50%;
+        height: 100px;
+        background-color: black;
+      }
+
+      .kutu3 {
+        /* max-width → genişlik maksimum 700px olabilir */
+        max-width: 700px;
+        height: 100px;
+        background-color: green;
+      }
+
+      .outer-box {
+        background-color: lightseagreen;
+        width: 50%;
+        height: 200px;
+        padding: 20px; /* İç boşluk ekleyerek görünümü iyileştiriyoruz */
+        color: white;
+      }
+
+      .inner-box {
+        background-color: lightgreen;
+        width: 50%;
+        height: 100px;
+        padding: 10px;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Temel Kutu Ölçüleri</h2>
+
+    <div class="kutu1"></div>
+    <br /><br /><br />
+
+    <div class="kutu2"></div>
+    <br /><br /><br />
+
+    <div class="kutu3"></div>
+
+    <br />
+    <hr />
+    <br />
+
+    <!-- İÇ İÇE KUTU ÖRNEĞİ -->
+    <h2>İç İçe Div Yapısı</h2>
+
+    <div class="outer-box">
+      <!-- OUTER BOX -->
+      <h3>OUT DIV</h3>
+
+      <div class="inner-box">
+        <!-- INNER BOX -->
+        <h3>IN DIV</h3>
+      </div>
+    </div>
+  </body>
+</html>
